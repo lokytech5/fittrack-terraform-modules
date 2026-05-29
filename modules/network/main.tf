@@ -5,7 +5,8 @@ resource "aws_vpc" "this" {
   enable_dns_hostnames = true
 
   tags = {
-    Name = "${var.project_name}-vpc"
+    Name        = "${var.project_name}-dev-vpc"
+    Environment = var.project_name
   }
 }
 
